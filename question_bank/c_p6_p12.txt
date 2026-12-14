@@ -1,0 +1,64 @@
+P6|राज्यपाल की नियुक्ति कौन करता है?|Who appoints the Governor?|मुख्यमंत्री~Chief Minister|राष्ट्रपति~President|राज्य विधानसभा~State Assembly|प्रधानमंत्री~Prime Minister|2
+P6|मृत्युदंड की माफी (pardon) का अधिकार राज्यपाल के पास है?|Does the Governor have power to pardon a death sentence?|हाँ~Yes|नहीं, केवल राष्ट्रपति के पास~No, only the President|हाँ, विधानसभा की अनुमति से~Yes, with Assembly's approval|केवल सुप्रीम कोर्ट के पास~Only with the Supreme Court|2
+P6|मुख्यमंत्री की नियुक्ति कौन करता है?|Who appoints the Chief Minister?|राज्यपाल (Art 164)~Governor (Art 164)|राष्ट्रपति~President|विधानसभा अध्यक्ष~Speaker|मुख्य सचिव~Chief Secretary|1
+P6|राज्य का महाधिवक्ता (Advocate General) किस अनुच्छेद में है?|Advocate General of a State is under:|अनुच्छेद 165~Art 165|अनुच्छेद 166~Art 166|अनुच्छेद 167~Art 167|अनुच्छेद 168~Art 168|1
+P6|विधान परिषद (Legislative Council) बनाने या समाप्त करने का अधिकार किसके पास है?|Power to create or abolish a Legislative Council lies with:|राज्य विधानसभा~State Assembly|संसद (Art 169)~Parliament (Art 169)|राष्ट्रपति~President|सुप्रीम कोर्ट~Supreme Court|2
+P6|विधानसभा सदस्यों की अधिकतम संख्या कितनी है?|Maximum strength of a Legislative Assembly:|300|500~500|545|600|2
+P6|विधानसभा सदस्यों की न्यूनतम संख्या (सामान्यतः) कितनी है?|Minimum strength of a Legislative Assembly (generally):|40|60~60|80|100|2
+P6|राज्य विधानसभा का सामान्य कार्यकाल कितने वर्ष है?|Normal term of a State Legislative Assembly:|4 वर्ष~4 years|5 वर्ष~5 years|6 वर्ष~6 years|7 वर्ष~7 years|2
+P6|विधानसभा अध्यक्ष (Speaker) से संबंधित अनुच्छेद कौन सा है?|Speaker of the State Assembly is covered under:|अनुच्छेद 178~Art 178|अनुच्छेद 170~Art 170|अनुच्छेद 172~Art 172|अनुच्छेद 186~Art 186|1
+P6|राज्यपाल किसी विधेयक को राष्ट्रपति के विचार के लिए आरक्षित कर सकते हैं, यह किस अनुच्छेद में है?|Governor can reserve a bill for the President's consideration under:|अनुच्छेद 200~Art 200|अनुच्छेद 201~Art 201|अनुच्छेद 202~Art 202|अनुच्छेद 213~Art 213|2
+P6|राज्य का वार्षिक बजट (Annual Financial Statement) किस अनुच्छेद में है?|State budget (Annual Financial Statement) is in:|अनुच्छेद 202~Art 202|अनुच्छेद 112~Art 112|अनुच्छेद 110~Art 110|अनुच्छेद 213~Art 213|1
+P6|राज्यपाल अध्यादेश कब जारी कर सकता है?|When can the Governor issue an ordinance?|विधानमंडल सत्र में न हो तब~When the Legislature is not in session|विधानमंडल सत्र में हो तब~When the Legislature is in session|कभी नहीं~Never|केवल चुनाव के दौरान~Only during elections|1
+P6|राज्यपाल का अध्यादेश जारी करने का अधिकार किस अनुच्छेद में है?|Governor's power to issue ordinances is in:|अनुच्छेद 212~Art 212|अनुच्छेद 213~Art 213|अनुच्छेद 214~Art 214|अनुच्छेद 215~Art 215|2
+P6|हर राज्य के लिए उच्च न्यायालय का प्रावधान किस अनुच्छेद में है?|Provision for a High Court for each State is in:|अनुच्छेद 214~Art 214|अनुच्छेद 215~Art 215|अनुच्छेद 216~Art 216|अनुच्छेद 217~Art 217|1
+P6|उच्च न्यायालय के न्यायाधीशों की नियुक्ति कौन करता है?|Who appoints High Court judges?|राज्यपाल~Governor|राष्ट्रपति (CJI, राज्यपाल और उस HC के मुख्य न्यायाधीश से परामर्श के बाद)~President (after consulting CJI, Governor and the HC Chief Justice)|मुख्यमंत्री~Chief Minister|विधानसभा~Assembly|2
+P6|उच्च न्यायालय की रिट जारी करने की शक्ति किस अनुच्छेद में है?|HC's writ power is in:|अनुच्छेद 225~Art 225|अनुच्छेद 226~Art 226|अनुच्छेद 227~Art 227|अनुच्छेद 228~Art 228|2
+P6|जिला न्यायाधीशों की नियुक्ति कौन करता है?|Who appoints District Judges?|राष्ट्रपति~President|राज्यपाल (उच्च न्यायालय की सलाह से)~Governor (in consultation with the High Court)|मुख्यमंत्री~Chief Minister|विधि मंत्री~Law Minister|2
+P6|दो या अधिक राज्यों के लिए एक ही उच्च न्यायालय किस अनुच्छेद में है?|Common High Court for two or more States is in:|अनुच्छेद 230~Art 230|अनुच्छेद 231~Art 231|अनुच्छेद 232~Art 232|अनुच्छेद 233~Art 233|2
+P8|भाग VII (राज्यों के लिए भाग B) किस संशोधन से निरस्त हुआ?|Part VII (States in Part B) was repealed by which amendment?|7वाँ (1956)~7th (1956)|1वाँ (1951)~1st (1951)|42वाँ (1976)~42nd (1976)|44वाँ (1978)~44th (1978)|1
+P8|संघ राज्य क्षेत्रों (UTs) का प्रशासन किस अनुच्छेद में है?|Administration of Union Territories is in:|अनुच्छेद 239~Art 239|अनुच्छेद 240~Art 240|अनुच्छेद 241~Art 241|अनुच्छेद 242~Art 242|1
+P8|कुछ केंद्र शासित प्रदेशों के लिए स्थानीय विधानमंडल का प्रावधान किस अनुच्छेद में है?|Local legislature for certain UTs is provided in:|अनुच्छेद 239A~Art 239A|अनुच्छेद 240~Art 240|अनुच्छेद 241~Art 241|अनुच्छेद 242~Art 242|1
+P8|UT के लिए उच्च न्यायालय का प्रावधान किस अनुच्छेद में है?|High Court for a UT is in:|अनुच्छेद 240~Art 240|अनुच्छेद 241~Art 241|अनुच्छेद 242~Art 242|अनुच्छेद 243~Art 243|2
+P8|कूर्ग (Coorg) से संबंधित अनुच्छेद 242 की वर्तमान स्थिति क्या है?|Present status of Art 242 (Coorg):|लागू~In force|निरस्त (Omitted)~Omitted|संशोधित~Amended|नया~New|2
+P9|पंचायतों में महिलाओं के लिए आरक्षण कितना है?|Women's reservation in Panchayats:|25%|1/3 (33%)~1/3 (33%)|50%|10%|2
+P9|पंचायती राज संस्थाओं का सामान्य कार्यकाल कितने वर्ष है?|Normal term of Panchayati Raj institutions:|4 वर्ष~4 years|5 वर्ष~5 years|6 वर्ष~6 years|3 वर्ष~3 years|2
+P9|ग्यारहवीं अनुसूची में पंचायत के कितने विषय हैं?|How many Panchayat subjects are in the 11th Schedule?|18|29~29|12|33|2
+P9|बारहवीं अनुसूची में नगरपालिका के कितने विषय हैं?|How many municipal subjects are in the 12th Schedule?|18~18|29|22|12|1
+P9|पंचायती राज व्यवस्था को संवैधानिक दर्जा किस संशोधन से मिला?|Panchayati Raj got constitutional status by:|73वाँ~73rd|74वाँ~74th|42वाँ~42nd|86वाँ~86th|1
+P9|नगरपालिकाओं को संवैधानिक दर्जा किस संशोधन से मिला?|Municipalities got constitutional status by:|73वाँ~73rd|74वाँ~74th|97वाँ~97th|101वाँ~101st|2
+P9|पंचायत के लिए राज्य वित्त आयोग (SFC) किस अनुच्छेद में है?|State Finance Commission for Panchayats is in:|243H|243I~243I|243K|243M|2
+P9|राज्य निर्वाचन आयोग (पंचायत) किस अनुच्छेद में है?|State Election Commission for Panchayats is in:|243K~243K|243I~243I|243J|243L|1
+P9|ग्राम सभा का प्रावधान किस अनुच्छेद में है?|Gram Sabha is provided in:|243A~243A|243B~243B|243C~243C|243D~243D|1
+P9|अनुसूचित क्षेत्रों पर 73वें संशोधन का भाग लागू नहीं होता, यह किस अनुच्छेद में है?|Part IX (73rd Amendment) does not apply to Scheduled Areas under:|243M~243M|243G~243G|243I~243I|243K~243K|1
+P9|सहकारी समितियों से संबंधित भाग किस नाम से है?|The Part on Co-operative Societies is:|भाग IXA~Part IXA|भाग IXB~Part IXB|भाग IX~Part IX|भाग X~Part X|2
+P9|सहकारी समितियों से संबंधित 97वाँ संशोधन किस वर्ष का है?|97th Amendment (Co-operatives) is of which year?|2005~2005|2011~2011|2016~2016|2018~2018|2
+P10|पाँचवीं अनुसूची किससे संबंधित है?|5th Schedule relates to:|असम के जनजातीय क्षेत्र~Tribal areas of Assam|अनुसूचित क्षेत्रों का प्रशासन (असम को छोड़कर)~Administration of Scheduled Areas (except Assam)|पंचायत~Panchayats|नगरपालिका~Municipalities|2
+P10|छठी अनुसूची किन राज्यों के जनजातीय क्षेत्रों पर लागू होती है?|6th Schedule applies to tribal areas of:|असम, मेघालय, त्रिपुरा, मिज़ोरम~Assam, Meghalaya, Tripura, Mizoram|बिहार, झारखंड~Bihar, Jharkhand|केरल, कर्नाटक~Kerala, Karnataka|पंजाब, हरियाणा~Punjab, Haryana|1
+P10|अनुच्छेद 244 किससे संबंधित है?|Art 244 deals with:|आरक्षण~Reservation|अनुसूचित और जनजातीय क्षेत्रों का प्रशासन~Administration of Scheduled and Tribal Areas|चुनाव~Elections|वित्त~Finance|2
+P10|अनुच्छेद 244A किस राज्य में स्वायत्त राज्य के गठन से संबंधित है?|Art 244A relates to formation of an autonomous State in:|नागालैंड~Nagaland|असम (जनजातीय क्षेत्र)~Assam (tribal areas)|मणिपुर~Manipur|सिक्किम~Sikkim|2
+P10|छठी अनुसूची की स्वायत्त जिला परिषद में अधिकतम कितने सदस्य हो सकते हैं?|Maximum members of an Autonomous District Council (6th Schedule):|20|30~30|40|50|2
+P11|संघ सूची में वर्तमान में कितने विषय हैं?|Union List currently has how many entries?|61|100~100|52|66|2
+P11|राज्य सूची में वर्तमान में कितने विषय हैं?|State List currently has how many entries?|61~61|52|100|66|1
+P11|समवर्ती सूची में वर्तमान में कितने विषय हैं?|Concurrent List currently has how many entries?|52~52|61|66|100|1
+P11|मूल रूप से संघ सूची में कितने विषय थे?|Originally, the Union List had how many entries?|97~97|100|61|52|1
+P11|मूल रूप से राज्य सूची में कितने विषय थे?|Originally, the State List had how many entries?|61|66~66|52|97|2
+P11|मूल रूप से समवर्ती सूची में कितने विषय थे?|Originally, the Concurrent List had how many entries?|47~47|52|66|61|1
+P11|अवशिष्ट शक्तियाँ (residuary powers) किसके पास हैं?|Residuary powers vest in:|राज्यों के पास~States|संसद के पास (Art 248)~Parliament (Art 248)|राष्ट्रपति के पास~President|सुप्रीम कोर्ट के पास~Supreme Court|2
+P11|GST कानून बनाने की शक्ति किस अनुच्छेद में दी गई है?|GST law-making power is given in:|अनुच्छेद 246A~Art 246A|अनुच्छेद 248~Art 248|अनुच्छेद 249~Art 249|अनुच्छेद 250~Art 250|1
+P11|GST से संबंधित 101वाँ संशोधन किस वर्ष का है?|101st Amendment (GST) is of which year?|2014~2014|2016~2016|2017~2017|2019~2019|2
+P11|GST काउंसिल किस अनुच्छेद में है?|GST Council is in:|अनुच्छेद 279A~Art 279A|अनुच्छेद 280~Art 280|अनुच्छेद 282~Art 282|अनुच्छेद 286~Art 286|1
+P11|राष्ट्रीय हित में संसद राज्य सूची पर कानून बना सकती है, यह किस अनुच्छेद में है?|Parliament can legislate on the State List in national interest under:|अनुच्छेद 249~Art 249|अनुच्छेद 250~Art 250|अनुच्छेद 252~Art 252|अनुच्छेद 253~Art 253|1
+P11|आपातकाल के दौरान संसद राज्य सूची पर कानून बना सकती है, यह किस अनुच्छेद में है?|During Emergency, Parliament can legislate on the State List under:|अनुच्छेद 249~Art 249|अनुच्छेद 250~Art 250|अनुच्छेद 251~Art 251|अनुच्छेद 252~Art 252|2
+P11|अंतरराष्ट्रीय संधियों को लागू करने के लिए संसद कानून बना सकती है, यह किस अनुच्छेद में है?|Parliament can make laws to implement international treaties under:|अनुच्छेद 252~Art 252|अनुच्छेद 253~Art 253|अनुच्छेद 254~Art 254|अनुच्छेद 255~Art 255|2
+P11|अंतरराज्यीय नदी जल विवादों का निपटारा किस अनुच्छेद में है?|Adjudication of inter-State river water disputes is in:|अनुच्छेद 261~Art 261|अनुच्छेद 262~Art 262|अनुच्छेद 263~Art 263|अनुच्छेद 264~Art 264|2
+P11|अंतरराज्यीय परिषद (Inter-State Council) किस अनुच्छेद में है?|Inter-State Council is in:|अनुच्छेद 262~Art 262|अनुच्छेद 263~Art 263|अनुच्छेद 264~Art 264|अनुच्छेद 265~Art 265|2
+P11|संघ सूची, राज्य सूची और समवर्ती सूची का वर्गीकरण किस अनुच्छेद में है?|Classification of subjects into lists is in:|अनुच्छेद 245~Art 245|अनुच्छेद 246~Art 246|अनुच्छेद 247~Art 247|अनुच्छेद 248~Art 248|2
+P12|"बिना कानून के कर नहीं लगाया जा सकता" का प्रावधान किस अनुच्छेद में है?|"No tax without authority of law" is in:|अनुच्छेद 264~Art 264|अनुच्छेद 265~Art 265|अनुच्छेद 266~Art 266|अनुच्छेद 267~Art 267|2
+P12|भारत की संचित निधि (Consolidated Fund of India) किस अनुच्छेद में है?|Consolidated Fund of India is in:|अनुच्छेद 265~Art 265|अनुच्छेद 266~Art 266|अनुच्छेद 267~Art 267|अनुच्छेद 268~Art 268|2
+P12|आकस्मिक निधि (Contingency Fund of India) किस अनुच्छेद में है?|Contingency Fund of India is in:|अनुच्छेद 266~Art 266|अनुच्छेद 267~Art 267|अनुच्छेद 268~Art 268|अनुच्छेद 269~Art 269|2
+P12|वित्त आयोग (Finance Commission) कितने वर्ष में गठित होता है?|Finance Commission is constituted every:|3 वर्ष~3 years|5 वर्ष~5 years|10 वर्ष~10 years|1 वर्ष~1 year|2
+P12|वित्त आयोग किस अनुच्छेद में है?|Finance Commission is in:|अनुच्छेद 279~Art 279|अनुच्छेद 280~Art 280|अनुच्छेद 281~Art 281|अनुच्छेद 282~Art 282|2
+P12|संघ से राज्यों को अनुदान (grants-in-aid) का प्रावधान किस अनुच्छेद में है?|Union grants-in-aid to certain States are in:|अनुच्छेद 270~Art 270|अनुच्छेद 275~Art 275|अनुच्छेद 280~Art 280|अनुच्छेद 283~Art 283|2
+P12|संपत्ति का अधिकार (Art 300A) किसके द्वारा सीमित किया जा सकता है?|Right to property (Art 300A) can be restricted by:|संविधान संशोधन~Constitutional amendment|केवल कानून (law) द्वारा~Only by law|राष्ट्रपति के आदेश से~By Presidential order|न्यायालय के आदेश से~By court order|2
+P12|अनुच्छेद 300A किस संशोधन के बाद संविधान में आया?|Art 300A came into the Constitution after:|42वाँ~42nd|44वाँ (1978)~44th (1978)|52वाँ~52nd|73वाँ~73rd|2

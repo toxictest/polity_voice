@@ -1,0 +1,50 @@
+P4|DPSP अदालत में लागू (enforceable) होते हैं या नहीं?|Are DPSP enforceable in a court?|हाँ~Yes|नहीं (Art 37)~No (Art 37)|केवल राज्यों में~Only in States|केवल संसद में~Only in Parliament|2
+P4|DPSP का प्रेरणा-स्रोत किस देश का संविधान है?|DPSP is inspired by the constitution of:|अमेरिका~USA|आयरलैंड~Ireland|ब्रिटेन~UK|फ्रांस~France|2
+P4|समान कार्य के लिए समान वेतन किस अनुच्छेद में है?|Equal pay for equal work is in:|अनुच्छेद 39(d)~Art 39(d)|अनुच्छेद 14~Art 14|अनुच्छेद 21~Art 21|अनुच्छेद 44~Art 44|1
+P4|निःशुल्क विधिक सहायता (free legal aid) किस अनुच्छेद में है?|Free legal aid is in:|39A|40|41|42|1
+P4|ग्राम पंचायतों के गठन का निर्देश किस अनुच्छेद में है?|Organisation of village panchayats is in:|अनुच्छेद 40~Art 40|अनुच्छेद 42~Art 42|अनुच्छेद 45~Art 45|अनुच्छेद 50~Art 50|1
+P4|समान नागरिक संहिता (UCC) किस अनुच्छेद में है?|Uniform Civil Code is in:|अनुच्छेद 44~Art 44|अनुच्छेद 45~Art 45|अनुच्छेद 46~Art 46|अनुच्छेद 47~Art 47|1
+P4|बाल्यावस्था देखभाल और शिक्षा (0–6 वर्ष) का निर्देश (Art 45) किस संशोधन से बदला गया?|Early childhood care (0–6 years) in Art 45 was changed by:|86वाँ संशोधन~86th Amendment|42वाँ संशोधन~42nd Amendment|44वाँ संशोधन~44th Amendment|73वाँ संशोधन~73rd Amendment|1
+P4|पर्यावरण, वन और वन्यजीव संरक्षण किस अनुच्छेद में है?|Protection of environment, forests and wildlife is in:|48A|47|49|51|1
+P4|न्यायपालिका को कार्यपालिका से अलग करने का निर्देश किस अनुच्छेद में है?|Separation of judiciary from executive is in:|अनुच्छेद 48~Art 48|अनुच्छेद 50~Art 50|अनुच्छेद 52~Art 52|अनुच्छेद 53~Art 53|2
+P4|पोषण स्तर बढ़ाने और मादक पेय/नशीली दवाओं पर रोक किस अनुच्छेद में है?|Raising nutrition and prohibiting intoxicating drinks/drugs is in:|अनुच्छेद 46~Art 46|अनुच्छेद 47~Art 47|अनुच्छेद 48~Art 48|अनुच्छेद 49~Art 49|2
+P4|सहकारी समितियों को बढ़ावा (Art 43B) किस संशोधन से जुड़ा है?|Promotion of cooperatives (Art 43B) is linked to:|97वाँ (2011)~97th (2011)|86वाँ~86th|73वाँ~73rd|42वाँ~42nd|1
+P4|उद्योगों के प्रबंधन में कर्मचारियों की भागीदारी (Art 43A) किस संशोधन से जुड़ी?|Workers' participation in management (Art 43A) was added by:|42वाँ~42nd|44वाँ~44th|52वाँ~52nd|61वाँ~61st|1
+P4|अनुच्छेद 39A (समान न्याय और निःशुल्क विधिक सहायता) किस संशोधन से जुड़ा?|Art 39A was added by:|42वाँ~42nd|44वाँ~44th|73वाँ~73rd|86वाँ~86th|1
+P4|मूल कर्तव्य (Fundamental Duties) किस संशोधन से जोड़े गए?|Fundamental Duties were added by:|42वाँ (1976)~42nd (1976)|44वाँ (1978)~44th (1978)|73वाँ (1992)~73rd (1992)|86वाँ (2002)~86th (2002)|1
+P4a|मूल कर्तव्य (Art 51A) कितने हैं?|How many Fundamental Duties are there (Art 51A)?|9|10|11~11|12|3
+P4a|6–14 वर्ष के बच्चों को शिक्षा के अवसर देने का मूल कर्तव्य किस संशोधन से जुड़ा?|The duty to provide education to children aged 6–14 was added by:|42वाँ~42nd|86वाँ (2002)~86th (2002)|73वाँ~73rd|97वाँ~97th|2
+P4a|स्वर्ण सिंह समिति का संबंध किससे है?|Swaran Singh Committee was related to:|मूल कर्तव्य~Fundamental Duties|आरक्षण~Reservation|चुनाव~Elections|वित्त~Finance|1
+P4a|क्या मूल कर्तव्यों को अदालत लागू कर सकती है?|Can courts enforce Fundamental Duties?|हाँ, सज़ा देकर~Yes, by giving punishment|नहीं, संविधान में इसके लिए कोई दंड का प्रावधान नहीं~No, the Constitution has no penalty for them|केवल राष्ट्रपति~Only the President|केवल संसद~Only Parliament|2
+P5|भारत के राष्ट्रपति के लिए न्यूनतम आयु कितनी है?|Minimum age to be President of India?|30 वर्ष~30 years|35 वर्ष~35 years|40 वर्ष~40 years|45 वर्ष~45 years|2
+P5|राष्ट्रपति का कार्यकाल कितने वर्ष का होता है?|What is the term of the President?|4 वर्ष~4 years|5 वर्ष~5 years|6 वर्ष~6 years|7 वर्ष~7 years|2
+P5|राष्ट्रपति के चुनाव में निर्वाचक मंडल (electoral college) में कौन होते हैं?|Who form the electoral college for the President?|केवल लोकसभा सदस्य~Only Lok Sabha members|संसद के दोनों सदन और राज्यों की विधानसभाओं के निर्वाचित सदस्य~Both Houses of Parliament and elected members of State Legislative Assemblies|केवल राज्य सभा सदस्य~Only Rajya Sabha members|राज्यपाल~Governors|2
+P5|राष्ट्रपति के महाभियोग (impeachment) के लिए सदनों में कितना बहुमत चाहिए?|For impeachment of the President, what majority is needed in the Houses?|साधारण बहुमत~Simple majority|आधे राज्य~Half of the States|दो-तिहाई बहुमत~Two-thirds majority|राष्ट्रपति की सहमति~President's consent|3
+P5|उपराष्ट्रपति का चुनाव कौन करता है?|Who elects the Vice-President?|लोकसभा~Lok Sabha|संसद के दोनों सदनों के सदस्य (संयुक्त रूप से)~Members of both Houses of Parliament (jointly)|राज्य विधानसभाएँ~State Assemblies|राष्ट्रपति~President|2
+P5|उपराष्ट्रपति राज्य सभा के पदेन सभापति (ex-officio Chairman) हैं, यह किस अनुच्छेद में है?|VP is ex-officio Chairman of Rajya Sabha under:|अनुच्छेद 63~Art 63|अनुच्छेद 64~Art 64|अनुच्छेद 65~Art 65|अनुच्छेद 66~Art 66|2
+P5|राष्ट्रपति का क्षमादान (pardoning power) किस अनुच्छेद में है?|Pardoning power of the President is in:|अनुच्छेद 72~Art 72|अनुच्छेद 74~Art 74|अनुच्छेद 76~Art 76|अनुच्छेद 80~Art 80|1
+P5|मंत्रिपरिषद राष्ट्रपति को सहायता और सलाह देती है, यह किस अनुच्छेद में है?|Council of Ministers aids and advises the President under:|अनुच्छेद 73~Art 73|अनुच्छेद 74~Art 74|अनुच्छेद 75~Art 75|अनुच्छेद 76~Art 76|2
+P5|प्रधानमंत्री की नियुक्ति कौन करता है?|Who appoints the Prime Minister?|लोकसभा अध्यक्ष~Speaker of Lok Sabha|राष्ट्रपति~President|उपराष्ट्रपति~Vice-President|भारत के मुख्य न्यायाधीश~Chief Justice of India|2
+P5|भारत के अटॉर्नी जनरल से संबंधित अनुच्छेद कौन सा है?|Attorney General of India is covered under:|अनुच्छेद 76~Art 76|अनुच्छेद 78~Art 78|अनुच्छेद 79~Art 79|अनुच्छेद 80~Art 80|1
+P5|राज्य सभा की अधिकतम सदस्य संख्या कितनी है?|What is the maximum strength of Rajya Sabha?|238|250~250|545|552|2
+P5|लोकसभा में राज्यों से अधिकतम कितने सदस्य हो सकते हैं?|Maximum members from States in Lok Sabha:|500|530~530|545|552|2
+P5|लोकसभा का कार्यकाल कितने वर्ष का है (सामान्य परिस्थिति में)?|Normal term of Lok Sabha:|4 वर्ष~4 years|5 वर्ष~5 years|6 वर्ष~6 years|7 वर्ष~7 years|2
+P5|राज्य सभा एक स्थायी सदन है, यह किस अनुच्छेद में है?|Rajya Sabha is a permanent House under:|अनुच्छेद 83~Art 83|अनुच्छेद 84~Art 84|अनुच्छेद 85~Art 85|अनुच्छेद 86~Art 86|1
+P5|धन विधेयक (Money Bill) की परिभाषा किस अनुच्छेद में है?|Definition of Money Bill is in:|अनुच्छेद 109~Art 109|अनुच्छेद 110~Art 110|अनुच्छेद 111~Art 111|अनुच्छेद 112~Art 112|2
+P5|राज्य सभा धन विधेयक पर कितने दिनों के भीतर सिफारिश कर सकती है?|Within how many days can RS make recommendations on a Money Bill?|7 दिन~7 days|14 दिन~14 days|30 दिन~30 days|60 दिन~60 days|2
+P5|केंद्रीय बजट (Annual Financial Statement) किस अनुच्छेद में है?|Union Budget (Annual Financial Statement) is in:|अनुच्छेद 110~Art 110|अनुच्छेद 112~Art 112|अनुच्छेद 113~Art 113|अनुच्छेद 114~Art 114|2
+P5|राष्ट्रपति अध्यादेश (ordinance) कब जारी कर सकते हैं?|When can the President issue an ordinance?|संसद सत्र चल रहा हो~When Parliament is in session|संसद सत्र न चल रहा हो~When Parliament is not in session|केवल चुनाव के समय~Only during elections|केवल आपातकाल में ही~Only during Emergency|2
+P5|संसद के पुनः समवेत होने के बाद अध्यादेश कितने महीने में पारित होना आवश्यक है?|After Parliament reassembles, an ordinance must be passed within how many months?|3 महीने~3 months|6 महीने~6 months|1 साल~1 year|2 साल~2 years|2
+P5|सर्वोच्च न्यायालय के न्यायाधीश की सेवानिवृत्ति आयु कितनी है?|Retirement age of Supreme Court judges:|60 वर्ष~60 years|62 वर्ष~62 years|65 वर्ष~65 years|70 वर्ष~70 years|3
+P5|NJAC (99वाँ संशोधन) को सुप्रीम कोर्ट ने किस वर्ष रद्द किया?|SC struck down NJAC (99th Amendment) in:|2014~2014|2015~2015|2017~2017|2018~2018|2
+P5|सर्वोच्च न्यायालय का सलाहकार क्षेत्राधिकार (advisory jurisdiction) किस अनुच्छेद में है?|Advisory jurisdiction of the SC is in:|अनुच्छेद 131~Art 131|अनुच्छेद 143~Art 143|अनुच्छेद 148~Art 148|अनुच्छेद 156~Art 156|2
+P5|केंद्र और राज्यों के विवाद का मूल (original) क्षेत्राधिकार किस अनुच्छेद में है?|Original jurisdiction (Centre vs States disputes) is in:|अनुच्छेद 131~Art 131|अनुच्छेद 132~Art 132|अनुच्छेद 136~Art 136|अनुच्छेद 142~Art 142|1
+P5|सुप्रीम कोर्ट का कानून सभी अदालतों पर बाध्यकारी है, यह किस अनुच्छेद में है?|SC's law is binding on all courts under:|अनुच्छेद 141~Art 141|अनुच्छेद 142~Art 142|अनुच्छेद 144~Art 144|अनुच्छेद 147~Art 147|1
+P5|पूर्ण न्याय (complete justice) करने की शक्ति किस अनुच्छेद में है?|Power to do complete justice is in:|अनुच्छेद 141~Art 141|अनुच्छेद 142~Art 142|अनुच्छेद 143~Art 143|अनुच्छेद 144~Art 144|2
+P5|नियंत्रक और महालेखापरीक्षक (CAG) का कार्यकाल कितना है?|What is the term of the CAG?|4 वर्ष या 60 वर्ष~4 years or 60 years|6 वर्ष या 65 वर्ष (जो पहले हो)~6 years or 65 years (whichever is earlier)|5 वर्ष~5 years|7 वर्ष~7 years|2
+P5|CAG किस अनुच्छेद में है?|CAG is in:|अनुच्छेद 146~Art 146|अनुच्छेद 148~Art 148|अनुच्छेद 149~Art 149|अनुच्छेद 150~Art 150|2
+P5|सुप्रीम कोर्ट को 'कोर्ट ऑफ रिकॉर्ड' का दर्जा किस अनुच्छेद में है?|SC as 'Court of Record' is under:|अनुच्छेद 129~Art 129|अनुच्छेद 130~Art 130|अनुच्छेद 131~Art 131|अनुच्छेद 132~Art 132|1
+P5|संसद के दोनों सदनों की संयुक्त बैठक (joint sitting) किस अनुच्छेद में है?|Joint sitting of Parliament is in:|अनुच्छेद 107~Art 107|अनुच्छेद 108~Art 108|अनुच्छेद 109~Art 109|अनुच्छेद 110~Art 110|2
+P5|राष्ट्रपति पर महाभियोग की प्रक्रिया किस अनुच्छेद में है?|Impeachment procedure of the President is in:|अनुच्छेद 60|अनुच्छेद 61~Art 61|अनुच्छेद 62~Art 62|अनुच्छेद 63~Art 63|2
+P5|संविधान में लोकसभा के लिए आरक्षित न्यूनतम आयु सीमा कितनी है?|Minimum age to be a Lok Sabha member:|21 वर्ष~21 years|25 वर्ष~25 years|30 वर्ष~30 years|35 वर्ष~35 years|2
+P5|राज्य सभा के सदस्य के लिए न्यूनतम आयु कितनी है?|Minimum age to be a Rajya Sabha member:|25 वर्ष~25 years|30 वर्ष~30 years|35 वर्ष~35 years|40 वर्ष~40 years|2

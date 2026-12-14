@@ -1,0 +1,69 @@
+P19|अनुच्छेद 361 किसे संरक्षण देता है?|Art 361 gives protection to:|प्रधानमंत्री~Prime Minister|राष्ट्रपति और राज्यपाल~President and Governors|न्यायाधीश~Judges|सांसद~MPs|2
+P19|अनुच्छेद 361B किससे संबंधित है?|Art 361B relates to:|लाभ के पद (office of profit) पर रोक से संबंधित शर्तें~Conditions relating to office of profit|प्रेस की स्वतंत्रता~Freedom of press|चुनाव आयोग~Election Commission|राष्ट्रपति का चुनाव~Election of President|1
+P19|अनुच्छेद 362 (रियासतों के शासकों के अधिकार) की वर्तमान स्थिति क्या है?|Present status of Art 362 (rights of rulers of Indian States):|लागू~In force|Omitted (26वाँ संशोधन, 1971)~Omitted (26th Amendment, 1971)|संशोधित~Amended|नया~New|2
+P19|प्रिवी पर्स (Privy Purse) किस संशोधन से समाप्त हुई?|Privy Purse was abolished by:|24वाँ~24th|26वाँ (1971)~26th (1971)|42वाँ~42nd|44वाँ~44th|2
+P19|अनुच्छेद 363A किससे संबंधित है?|Art 363A relates to:|रियासत की मान्यता की समाप्ति और प्रिवी पर्स~Ending of recognition of rulers and privy purse|चुनाव~Elections|कर~Tax|आरक्षण~Reservation|1
+P19|अनुच्छेद 365 किससे संबंधित है?|Art 365 relates to:|संघ के निर्देशों का पालन न होने पर परिणाम~Effect of non-compliance with Union directions|चुनाव~Elections|कर~Tax|मंत्रियों की नियुक्ति~Appointment of ministers|1
+P19|अनुच्छेद 367 किस विषय से संबंधित है?|Art 367 deals with:|व्याख्या (Interpretation)~Interpretation|आपातकाल~Emergency|आरक्षण~Reservation|कर~Tax|1
+P20|संविधान संशोधन की प्रक्रिया किस अनुच्छेद में है?|Constitutional amendment procedure is in:|अनुच्छेद 367~Art 367|अनुच्छेद 368~Art 368|अनुच्छेद 369~Art 369|अनुच्छेद 370~Art 370|2
+P20|सामान्य संशोधन के लिए दोनों सदनों में कितना बहुमत चाहिए?|For an ordinary amendment, both Houses need:|साधारण बहुमत~Simple majority|उपस्थित और मतदान करने वालों का दो-तिहाई तथा कुल सदस्यों का बहुमत~Two-thirds of present and voting plus majority of total membership|आधे राज्यों की स्वीकृति~Consent of half the States|राष्ट्रपति की स्वीकृति~President's approval|2
+P20|मूल ढाँचा सिद्धांत (basic structure) किस मामले से आया?|Basic structure doctrine came from:|केशवानंद भारती (1973)~Kesavananda Bharati (1973)|गोलकनाथ (1967)~Golaknath (1967)|बोम्मई (1994)~Bommai (1994)|मेनका गांधी (1978)~Maneka Gandhi (1978)|1
+P20|मिनर्वा मिल्स (1980) में सुप्रीम कोर्ट ने क्या कहा?|What did Minerva Mills (1980) hold?|संसद की शक्ति असीमित है~Parliament's power is unlimited|संसद की शक्ति मूल ढाँचे से सीमित है~Parliament's power is limited by the basic structure|राज्यों की शक्ति सर्वोच्च है~State's power is supreme|कुछ नहीं~Nothing|2
+P20|24वें संशोधन (1971) ने क्या स्पष्ट किया?|24th Amendment (1971) clarified that:|मौलिक अधिकार कम नहीं किए जा सकते~FR cannot be reduced|संसद मौलिक अधिकारों में भी संशोधन कर सकती है~Parliament can amend FR too|राष्ट्रपति के पास अधिक शक्ति है~President has more power|न्यायपालिका को शक्ति मिली~Judiciary got power|2
+P20|44वाँ संशोधन (1978) मुख्य रूप से किसके लिए था?|44th Amendment (1978) mainly was about:|आपातकाल के दुरुपयोग पर रोक और संपत्ति का अधिकार हटाना~Safeguards against misuse of emergency and removing property as FR|चुनाव सुधार~Election reforms|शिक्षा~Education|आरक्षण~Reservation|1
+P20|42वें संशोधन (1976) को किस नाम से जाना जाता है?|42nd Amendment is known as:|लघु संविधान (Mini Constitution)~Mini Constitution|पहला संविधान~First Constitution|नया संविधान~New Constitution|संविधान की आत्मा~Soul of Constitution|1
+P20|पहला संशोधन (1951) किससे संबंधित है?|1st Amendment (1951) related to:|9वीं अनुसूची और उचित प्रतिबंध~9th Schedule and reasonable restrictions|चुनाव~Elections|आपातकाल~Emergency|कर~Tax|1
+P20|52वाँ संशोधन (1985) क्या लाया?|52nd Amendment (1985) brought:|दल-बदल विरोधी कानून (10वीं अनुसूची)~Anti-defection law (10th Schedule)|पंचायत~Panchayat|GST~GST|आरक्षण~Reservation|1
+P20|86वाँ संशोधन (2002) क्या लाया?|86th Amendment (2002) brought:|शिक्षा का अधिकार (Art 21A)~Right to Education (Art 21A)|GST~GST|पंचायत~Panchayat|नगरपालिका~Municipalities|1
+P20|89वें संशोधन (2003) से किस आयोग का विभाजन हुआ?|89th Amendment (2003) split which commission?|राष्ट्रीय अनुसूचित जाति एवं जनजाति आयोग (338 और 338A)~NCSC (Art 338 and 338A)|CAG~CAG|UPSC~UPSC|NCBC~NCBC|1
+P20|91वाँ संशोधन (2003) किससे संबंधित है?|91st Amendment (2003) related to:|मंत्रिपरिषद का आकार (लोकसभा के 15% तक)~Size of Council of Ministers (max 15% of LS)|पंचायत~Panchayat|आरक्षण~Reservation|कर~Tax|1
+P20|93वाँ संशोधन (2005) का मुख्य प्रावधान क्या है?|Main provision of the 93rd Amendment (2005):|अनुच्छेद 15(5) (निजी शिक्षा संस्थानों में आरक्षण)~Art 15(5) (reservation in private educational institutions)|GST~GST|पंचायत~Panchayat|भाषा~Language|1
+P20|97वाँ संशोधन (2011) क्या लाया?|97th Amendment (2011) brought:|सहकारी समितियाँ (Art 43B, Part IXB)~Co-operative societies (Art 43B, Part IXB)|GST~GST|आरक्षण~Reservation|पंचायत~Panchayat|1
+P20|99वाँ संशोधन (2014) के साथ क्या हुआ?|What happened to the 99th Amendment (2014)?|लागू होकर चलता रहा~Remained in force|सुप्रीम कोर्ट ने 2015 में रद्द किया~Struck down by SC in 2015|कभी पारित नहीं हुआ~Never passed|पूर्णतः वैध रहा~Remained fully valid|2
+P20|101वाँ संशोधन (2016) क्या लाया?|101st Amendment (2016) brought:|GST (Art 246A, 279A)~GST (Art 246A, 279A)|पंचायत~Panchayat|आरक्षण~Reservation|चुनाव सुधार~Election reforms|1
+P20|102वाँ संशोधन (2018) क्या लाया?|102nd Amendment (2018) brought:|NCBC (Art 338B) और SEBC सूची (Art 342A)~NCBC (Art 338B) and SEBC list (Art 342A)|GST~GST|चुनाव~Elections|पंचायत~Panchayat|1
+P20|103वाँ संशोधन (2019) किसके लिए है?|103rd Amendment (2019) is for:|EWS आरक्षण (Art 15(6), 16(6))~EWS reservation (Art 15(6), 16(6))|OBC~OBC|SC~SC|ST~ST|1
+P20|104वाँ संशोधन (2019) ने क्या समाप्त किया?|104th Amendment (2019) ended:|Anglo-Indian नामांकन (Art 331)~Anglo-Indian nomination (Art 331)|GST~GST|पंचायत~Panchayat|आरक्षण~Reservation|1
+P20|106वाँ संशोधन (2023) किस नाम से जाना जाता है?|106th Amendment (2023) is known as:|नारी शक्ति वंदन अधिनियम~Nari Shakti Vandan Adhiniyam|जन लोकपाल~Jan Lokpal|भूमि अधिग्रहण अधिनियम~Land Acquisition Act|GST अधिनियम~GST Act|1
+P20|7वाँ संशोधन (1956) क्या था?|7th Amendment (1956):|राज्य पुनर्गठन और भाग VII का निरस्त होना~State reorganisation and repeal of Part VII|GST~GST|आपातकाल~Emergency|आरक्षण~Reservation|1
+P20|61वाँ संशोधन (1988) क्या था?|61st Amendment (1988):|मताधिकार की आयु 21 से 18 वर्ष~Voting age reduced from 21 to 18|GST~GST|पंचायत~Panchayat|आपातकाल~Emergency|1
+P20|73वाँ संशोधन (1992) का विषय क्या है?|Subject of the 73rd Amendment (1992):|पंचायती राज~Panchayati Raj|नगरपालिका~Municipalities|GST~GST|न्यायपालिका~Judiciary|1
+P20|74वाँ संशोधन (1992) का विषय क्या है?|Subject of the 74th Amendment (1992):|नगरपालिकाएँ~Municipalities|पंचायत~Panchayat|GST~GST|आरक्षण~Reservation|1
+P21|अनुच्छेद 370 किससे संबंधित है?|Art 370 relates to:|जम्मू-कश्मीर का विशेष दर्जा (2019 में निष्प्रभावी)~Special status of J&K (rendered ineffective in 2019)|आरक्षण~Reservation|GST~GST|चुनाव~Elections|1
+P21|अनुच्छेद 371A किस राज्य से संबंधित है?|Art 371A relates to:|नागालैंड~Nagaland|असम~Assam|मणिपुर~Manipur|सिक्किम~Sikkim|1
+P21|अनुच्छेद 371J किस राज्य से संबंधित है?|Art 371J relates to:|कर्नाटक~Karnataka|केरल~Kerala|तमिलनाडु~Tamil Nadu|आंध्र प्रदेश~Andhra Pradesh|1
+P21|अनुच्छेद 372 किसकी निरंतरता से संबंधित है?|Art 372 is about continuance of:|मौजूदा कानूनों की निरंतरता~Existing laws|चुनाव~Elections|आरक्षण~Reservation|गिरफ्तारी~Arrest|1
+P21|अनुच्छेद 379–391 की वर्तमान स्थिति क्या है?|Present status of Arts 379–391:|लागू~In force|Omitted (हटाए गए)~Omitted|संशोधित~Amended|नया~New|2
+P21|अनुच्छेद 392 की वर्तमान स्थिति क्या है?|Present status of Art 392:|Omitted~Omitted|जीवित (संविधान में मौजूद)~Alive (present in the Constitution)|निरस्त~Repealed|नया~New|2
+P21|अनुच्छेद 369 की वर्तमान स्थिति क्या है?|Present status of Art 369:|Omitted (ऐतिहासिक)~Omitted (historical)|लागू~In force|संशोधित~Amended|नया~New|1
+P21|अनुच्छेद 371 किन राज्यों के लिए है?|Art 371 is for:|महाराष्ट्र और गुजरात~Maharashtra and Gujarat|असम और मणिपुर~Assam and Manipur|नागालैंड~Nagaland|केरल~Kerala|1
+P22|संविधान का संक्षिप्त नाम किस अनुच्छेद में है?|Short title of the Constitution is in:|अनुच्छेद 393~Art 393|अनुच्छेद 394~Art 394|अनुच्छेद 395~Art 395|अनुच्छेद 396~Art 396|1
+P22|संविधान पूर्णतः किस तारीख से लागू हुआ?|Full Constitution came into force on:|26 नवंबर 1949~26 Nov 1949|26 जनवरी 1950~26 Jan 1950|15 अगस्त 1947~15 Aug 1947|9 दिसंबर 1946~9 Dec 1946|2
+P22|हिंदी पाठ को प्रामाणिक (authoritative) बनाने वाला अनुच्छेद कौन सा है?|Which article makes the Hindi text authoritative?|अनुच्छेद 394A~Art 394A|अनुच्छेद 395~Art 395|अनुच्छेद 343~Art 343|अनुच्छेद 351~Art 351|1
+P22|अनुच्छेद 394A किस संशोधन से जोड़ा गया?|Art 394A was added by:|58वाँ (1987)~58th (1987)|52वाँ~52nd|42वाँ~42nd|44वाँ~44th|1
+P22|भारत शासन अधिनियम 1935 किस अनुच्छेद से निरस्त हुआ?|Government of India Act 1935 was repealed by:|अनुच्छेद 393~Art 393|अनुच्छेद 395~Art 395|अनुच्छेद 394~Art 394|अनुच्छेद 396~Art 396|2
+P22|भारत स्वतंत्रता अधिनियम 1947 किस अनुच्छेद से निरस्त हुआ?|Indian Independence Act 1947 was repealed by:|अनुच्छेद 395~Art 395|अनुच्छेद 396~Art 396|अनुच्छेद 397~Art 397|अनुच्छेद 398~Art 398|1
+P22|संविधान सभा की पहली बैठक किस तारीख को हुई?|First meeting of the Constituent Assembly was held on:|9 दिसंबर 1946~9 Dec 1946|26 जनवरी 1950~26 Jan 1950|15 अगस्त 1947~15 Aug 1947|26 नवंबर 1949~26 Nov 1949|1
+P22|संविधान सभा की मसौदा समिति (Drafting Committee) के अध्यक्ष कौन थे?|Who was the Chairman of the Drafting Committee?|डॉ. राजेंद्र प्रसाद~Dr Rajendra Prasad|डॉ. भीमराव आंबेडकर~Dr B R Ambedkar|जवाहरलाल नेहरू~Jawaharlal Nehru|सरदार पटेल~Sardar Patel|2
+P22|उद्देश्य प्रस्ताव (Objectives Resolution) किसने पेश किया?|Objectives Resolution was moved by:|सरदार पटेल~Sardar Patel|जवाहरलाल नेहरू~Jawaharlal Nehru|डॉ. राजेंद्र प्रसाद~Dr Rajendra Prasad|डॉ. आंबेडकर~Dr Ambedkar|2
+SCH|पहली अनुसूची किससे संबंधित है?|First Schedule relates to:|राज्य व केंद्र शासित प्रदेश~States and UTs|वेतन~Salaries|शपथ~Oaths|सीटें~Seats|1
+SCH|दूसरी अनुसूची किससे संबंधित है?|Second Schedule relates to:|वेतन और भत्ते~Salaries and allowances|शपथ~Oaths|राज्यसभा सीटें~RS seats|आरक्षण~Reservation|1
+SCH|तीसरी अनुसूची किससे संबंधित है?|Third Schedule relates to:|शपथ के प्रारूप~Forms of oaths|वेतन~Salaries|सीटें~Seats|कर~Tax|1
+SCH|चौथी अनुसूची किससे संबंधित है?|Fourth Schedule relates to:|राज्यसभा में सीटों का आवंटन~Allocation of RS seats|शपथ~Oaths|वेतन~Salaries|भाषा~Languages|1
+SCH|सातवीं अनुसूची किससे संबंधित है?|7th Schedule relates to:|तीन सूचियाँ (संघ, राज्य, समवर्ती)~Three lists (Union, State, Concurrent)|भाषा~Languages|आरक्षण~Reservation|कर~Tax|1
+SCH|आठवीं अनुसूची में कितनी भाषाएँ हैं?|How many languages are in the 8th Schedule?|14|18|22~22|24|3
+SCH|नौवीं अनुसूची किससे संबंधित है?|9th Schedule relates to:|कानूनों की सुरक्षा सूची (Art 31B)~List of protected laws (Art 31B)|भाषा~Languages|वेतन~Salaries|शपथ~Oaths|1
+SCH|दसवीं अनुसूची किससे संबंधित है?|10th Schedule relates to:|दल-बदल विरोधी कानून~Anti-defection law|चुनाव~Elections|पंचायत~Panchayats|आरक्षण~Reservation|1
+SCH|ग्यारहवीं अनुसूची में पंचायत के कितने विषय हैं?|How many Panchayat subjects are in the 11th Schedule?|18|29~29|33|12|2
+SCH|बारहवीं अनुसूची में नगरपालिका के कितने विषय हैं?|How many municipal subjects are in the 12th Schedule?|18~18|29|22|12|1
+SCH|आठवीं अनुसूची में मूल रूप से कितनी भाषाएँ थीं?|How many languages did the 8th Schedule originally have?|14~14|18|22|21|1
+SCH|92वें संशोधन (2003) से कौन सी भाषाएँ जुड़ीं?|Which languages were added by the 92nd Amendment (2003)?|बोडो, डोगरी, मैथिली, संथाली~Bodo, Dogri, Maithili, Santhali|पंजाबी, उर्दू~Punjabi, Urdu|असमिया, गुजराती~Assamese, Gujarati|तमिल, तेलुगु~Tamil, Telugu|1
+SCH|संघ सूची में वर्तमान में कितने विषय हैं?|Union List currently has how many entries?|61|100~100|52|97|2
+SCH|समवर्ती सूची में वर्तमान में कितने विषय हैं?|Concurrent List currently has how many entries?|52~52|61|66|97|1
+SCH|शिक्षा किस सूची में है?|Education is in which list?|संघ सूची~Union List|राज्य सूची~State List|समवर्ती सूची~Concurrent List|कोई नहीं~None|3
+SCH|पुलिस किस सूची में है?|Police is in which list?|संघ सूची~Union List|राज्य सूची~State List|समवर्ती सूची~Concurrent List|अवशिष्ट~Residuary|2
+SCH|रक्षा किस सूची में है?|Defence is in which list?|संघ सूची~Union List|राज्य सूची~State List|समवर्ती सूची~Concurrent List|अवशिष्ट~Residuary|1
+SCH|समवर्ती सूची में केंद्र और राज्य के कानून में टकराव हो तो किस अनुच्छेद से निर्णय होता है?|In a conflict between Union and State laws on the Concurrent List, which article decides?|अनुच्छेद 254~Art 254|अनुच्छेद 245~Art 245|अनुच्छेद 246~Art 246|अनुच्छेद 248~Art 248|1
+SCH|पाँचवीं अनुसूची किससे संबंधित है?|5th Schedule relates to:|अनुसूचित क्षेत्रों का प्रशासन~Administration of Scheduled Areas|GST~GST|राज्यसभा~Rajya Sabha|चुनाव~Elections|1
+SCH|छठी अनुसूची में स्वायत्त जिला परिषदें किन राज्यों में हैं?|Autonomous District Councils under the 6th Schedule are in:|असम, मेघालय, त्रिपुरा, मिज़ोरम~Assam, Meghalaya, Tripura, Mizoram|बिहार, झारखंड~Bihar, Jharkhand|केरल, कर्नाटक~Kerala, Karnataka|पंजाब, हरियाणा~Punjab, Haryana|1
+SCH|अवशिष्ट विधायी शक्तियाँ (residuary) किसके पास हैं?|Residuary legislative powers are with:|राज्यों के पास~States|संसद के पास (Art 248)~Parliament (Art 248)|राष्ट्रपति के पास~President|सुप्रीम कोर्ट के पास~Supreme Court|2
